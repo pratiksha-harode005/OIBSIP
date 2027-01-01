@@ -1,0 +1,22 @@
+{
+  "open youtube": {
+    "action": "url",
+    "target": "https://www.youtube.com",
+    "response": "Opening YouTube in your browser."
+  },
+  "open github": {
+    "action": "url",
+    "target": "https://github.com",
+    "response": "Opening GitHub in your browser."
+  },
+  "open notepad": {
+    "action": "app",
+    "target": "notepad.exe",
+    "response": "Opening Notepad."
+  },
+  "motivate me": {
+    "action": "reply",
+    "target": "",
+    "response": "Keep going! Small consistent steps build big results."
+  }
+}

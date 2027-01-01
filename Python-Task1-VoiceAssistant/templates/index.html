@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desktop Voice Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <h1>Desktop Voice Assistant</h1>
+      <span id="statusBadge" class="status-badge" aria-live="polite">Ready</span>
+    </header>
+
+    <div id="reminderBanner" class="reminder-banner hidden" role="alert">
+      <span id="reminderText"></span>
+      <button id="dismissReminder" type="button" aria-label="Dismiss reminder">Dismiss</button>
+    </div>
+
+    <section id="chatArea" class="chat-area" aria-label="Conversation">
+      <div class="msg-row assistant">
+        <div class="bubble">
+          <strong>Assistant:</strong>
+          Hello! Click <b>Speak</b> or type a message below. Try <i>"Hello"</i>,
+          <i>"What time is it?"</i>, <i>"Weather in Mumbai"</i>, <i>"Who is Nikola Tesla?"</i>,
+          or <i>"Remind me in 10 seconds to stretch"</i>.
+        </div>
+      </div>
+    </section>
+
+    <form id="chatForm" class="input-bar" autocomplete="off">
+      <input
+        id="messageInput"
+        type="text"
+        placeholder="Type a command or question if mic is unavailable..."
+        aria-label="Message input"
+      />
+      <button id="sendBtn" type="submit">Send</button>
+      <button id="speakBtn" type="button" class="speak-btn">Speak</button>
+    </form>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
